@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DesiVerse – Discover. Explore. Celebrate.
 
 ## About the Project
@@ -67,3 +68,6 @@ DesiVerse/
 
 ## Live Website
 To be updated after deployment.
+=======
+# n230267-DesiVerse
+>>>>>>> 1fcc3fe376fe428c58dc96d8edbf3fe69ee2366c
