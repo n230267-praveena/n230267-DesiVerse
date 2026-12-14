@@ -1,0 +1,306 @@
+*{margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+html{
+    scroll-behavior:smooth;
+}
+body{
+    font-family:"Georgia",serif;
+    background-color: aquamarine;
+    color:blanchedalmond;
+    line-height:1.6;
+
+
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:22px 7%;
+    background-color: blanchedalmond;
+    border-bottom: 1px solid;
+}
+header h1 {
+    font-size: 30px;
+    color: #8B5945;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #342D28;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #A15D43;
+}
+
+/* HERO SECTION */
+#home {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(
+        rgba(52, 45, 40, 0.35),
+        rgba(52, 45, 40, 0.35)
+    ),
+    url("https://images.unsplash.com/photo-1564507592333-c60657eea523")
+    center/cover no-repeat;
+    color: #FFFFFF;
+}
+
+#home h2 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+#home p {
+    font-size: 21px;
+    letter-spacing: 2px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #342D28;
+    color: #F5EFE4;
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    #home h2 {
+        font-size: 36px;
+    }
+
+    #home p {
+        font-size: 16px;
+    }
+}
+<!-- HERO SECTION -->
+<section id="home">
+    <p class="hero-label">A JOURNEY THROUGH INDIA</p>
+    <h2>Every Culture Has a Story</h2>
+    <p>Discover. Explore. Celebrate.</p>
+    <a href="#explore" class="hero-btn">Explore India</a>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="about">
+    <p class="section-label">OUR STORY</p>
+    <h2>More Than Just a Place</h2>
+
+    <p>
+        India is a beautiful collection of cultures,
+        traditions, languages, art and stories.
+        Every region has something unique to share.
+        DesiVerse brings these stories together in
+        one digital space, helping people discover
+        and celebrate the beauty of Indian heritage.
+    </p>
+</section>
+
+<!-- EXPLORE SECTION -->
+<section id="explore" class="explore">
+    <p class="section-label">EXPLORE THE DIVERSITY</p>
+    <h2>Discover India's Cultural Treasures</h2>
+
+    <div class="category-container">
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523" alt="Indian heritage architecture">
+            <h3>Heritage & Places</h3>
+            <p>Explore India's timeless monuments and hidden destinations.</p>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d" alt="Traditional Indian food">
+            <h3>Food & Flavours</h3>
+            <p>Discover regional dishes and traditional recipes.</p>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1604608672516-f1b9c4e5f5c7" alt="Indian festival decorations">
+            <h3>Festivals & Traditions</h3>
+            <p>Celebrate the customs and festivals of India.</p>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b" alt="Traditional artwork">
+            <h3>Art & Crafts</h3>
+            <p>Appreciate the creativity of Indian artisans.</p>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300" alt="Indian community">
+            <h3>People & Stories</h3>
+            <p>Meet communities and discover their stories.</p>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad" alt="Cultural performance">
+            <h3>Folk Culture</h3>
+            <p>Experience traditional music and dance forms.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PRICING SECTION -->
+<section id="pricing" class="pricing">
+    <p class="section-label">OUR PLANS</p>
+    <h2>Explore DesiVerse</h2>
+    <p>Choose how you want to experience our platform.</p>
+
+    <div class="pricing-table">
+        <table>
+            <tr>
+                <th>Features</th>
+                <th>Explorer</th>
+                <th>Discoverer</th>
+                <th>Enthusiast</th>
+            </tr>
+
+            <tr>
+                <td>Explore Categories</td>
+                <td>Yes</td>
+                <td>Yes</td>
+                <td>Yes</td>
+            </tr>
+
+            <tr>
+                <td>Featured Stories</td>
+                <td>Basic</td>
+                <td>All</td>
+                <td>All</td>
+            </tr>
+
+            <tr>
+                <td>Travel Guides</td>
+                <td>Limited</td>
+                <td>Full Access</td>
+                <td>Full Access</td>
+            </tr>
+
+            <tr>
+                <td>Personal Wishlist</td>
+                <td>No</td>
+                <td>Yes</td>
+                <td>Yes</td>
+            </tr>
+
+            <tr>
+                <td>Price</td>
+                <td>Free</td>
+                <td>Free</td>
+                <td>Free</td>
+            </tr>
+        </table>
+    </div>
+</section>
+/* CONTACT SECTION */
+
+.contact {
+    padding: 80px 7%;
+    text-align: center;
+    background-color: #EEE5D8;
+}
+
+.contact-intro {
+    margin-bottom: 35px;
+    color: #62564D;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+    text-align: left;
+}
+
+.contact-info {
+    padding: 30px;
+    background-color: #F5EFE4;
+}
+
+.contact-info h3 {
+    margin-bottom: 18px;
+    color: #8B5945;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+}
+
+.contact-info a {
+    display: inline-block;
+    margin-right: 15px;
+    color: #8B5945;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form input,
+form textarea {
+    padding: 13px;
+    border: 1px solid #D8CBB9;
+    background-color: #F5EFE4;
+    font-family: inherit;
+}
+
+form button {
+    padding: 14px;
+    background-color: #8B5945;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #342D28;
+}
+
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+#topBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 18px;
+    background: #8B5945;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
